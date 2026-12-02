@@ -1,0 +1,84 @@
+https://www.figma.com/proto/cTLje74jxKMMao5fq466U4/Untitled?node-id=1-8&p=f&t=0f5C424mwmNS7bj5-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A8
+
+
+# Make Fase - Prototype FAQ-sectie Homepage (Questoria)
+
+## User story - 41
+Als bezoeker wil ik een FAQ-sectie op de homepage zien zodat ik snel antwoorden kan vinden op veelgestelde vragen zonder verder te hoeven zoeken.
+
+## Inleiding
+In de Make-fase is er een prototype gemaakt voor een FAQ-sectie op de homepage van de webshop *Questoria*. Deze FAQ-sectie is ontworpen in Figma en laat zien hoe bezoekers snel veelgestelde vragen kunnen bekijken zonder dat zij naar een andere pagina hoeven te gaan.
+
+Het doel van dit prototype is om te testen of de FAQ duidelijk, overzichtelijk en makkelijk te gebruiken is voor bezoekers.
+
+---
+
+## Doel van het Prototype
+- Bezoekers snel antwoorden laten vinden op veelgestelde vragen
+- De homepage informatiever en gebruiksvriendelijker maken
+- Testen of het accordion-systeem logisch en duidelijk werkt
+- Voorkomen dat bezoekers onnodig verder moeten zoeken
+
+---
+
+## Gebouwde Onderdelen
+
+### FAQ-sectie
+Op de homepage is een aparte FAQ-sectie toegevoegd. Hierin staan meerdere veelgestelde vragen die bezoekers kunnen openen om het antwoord te bekijken.
+
+Doel: belangrijke informatie direct beschikbaar maken op de homepage.
+
+---
+
+### Accordion-systeem
+De vragen zijn opgebouwd als een accordion. Dit betekent dat een bezoeker op een vraag kan klikken om het antwoord te tonen.
+
+Doel: de pagina overzichtelijk houden en bezoekers zelf laten kiezen welke informatie zij willen lezen.
+
+---
+
+### Vraag en Antwoord Structuur
+Elke FAQ bestaat uit:
+- Een duidelijke vraag
+- Een bijbehorend antwoord
+- Een visuele scheiding tussen vragen
+
+Doel: zorgen dat bezoekers snel begrijpen welke informatie bij welke vraag hoort.
+
+---
+
+## Design Keuzes
+- Overzichtelijke en rustige vormgeving
+- Duidelijke scheiding tussen vragen en antwoorden
+- Compacte opbouw zodat de FAQ niet te veel ruimte inneemt
+- Interactie via klikken om antwoorden te openen
+
+---
+
+## UX Overwegingen
+Tijdens het ontwerpen is rekening gehouden met:
+- Snelle scanbaarheid van vragen
+- Herkenbare interactie door het accordion-systeem
+- Eenvoudige bediening zonder extra uitleg
+- Directe toegang tot belangrijke informatie op de homepage
+
+---
+
+## Huidige Beperkingen van het Prototype
+- Het prototype is vooral visueel uitgewerkt
+- De FAQ bevat nog een beperkt aantal vragen
+- Er is nog geen zoekfunctie binnen de FAQ
+- Het responsive gedrag is nog niet volledig getest
+
+---
+
+## Volgende Stappen
+- High fidelity testen met gebruikers in de Check-fase
+- Feedback verwerken op basis van de observatietest
+- Eventueel meer veelgestelde vragen toevoegen
+- Mogelijk een zoekfunctie toevoegen voor specifieke vragen
+
+---
+
+## Conclusie
+Het prototype laat zien hoe een FAQ-sectie op de homepage bezoekers helpt om snel antwoorden te vinden op veelgestelde vragen. Door het accordion-systeem blijft de pagina overzichtelijk en kunnen bezoekers makkelijk de informatie openen die voor hen relevant is.

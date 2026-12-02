@@ -1,0 +1,16 @@
+:root {
+    --space-md: 1rem;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    background-color: #dfe4ea;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}

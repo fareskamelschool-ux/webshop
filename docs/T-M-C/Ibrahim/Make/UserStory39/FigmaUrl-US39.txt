@@ -1,0 +1,108 @@
+https://www.figma.com/proto/Xp7PWRHBMkxmiLwsTxYMS1/Untitled?node-id=17-8&starting-point-node-id=17%3A8
+
+
+#  Make Fase – Prototype Homepage Webshop (Questoria)
+
+## User story - 39
+Als bezoeker wil ik een overzichtelijke interface zodat ik makkelijk door de webshop kan navigeren.
+
+##  Inleiding
+In de Make-fase hebben wij een eerste prototype ontwikkeld van de homepage van onze webshop *Questoria*. Dit prototype is ontworpen in Figma en geeft een visuele weergave van hoe de uiteindelijke webshop eruit zal zien.
+
+Het doel van dit prototype is om te testen of de structuur, layout en gebruikerservaring aansluiten bij de wensen van de gebruiker.
+
+---
+
+##  Doel van het Prototype
+- Visualiseren van de homepage structuur  
+- Testen van gebruiksvriendelijkheid (UX)  
+- Controleren of de gebruiker intuïtief kan navigeren  
+- Basis leggen voor de uiteindelijke ontwikkeling  
+
+---
+
+##  Onderdelen van de Homepage
+
+###  Header / Navigatie
+De header bevat:
+- Logo / titel (*Webshop*)
+- Menu-icoon (links)
+- Account-icoon (rechts)
+- Winkelwagen-icoon
+
+ Doel: snelle toegang tot belangrijke functies
+
+---
+
+###  Categorieën
+Onder de header staan categorieën:
+- Thrillers  
+- Mysteries  
+- Actie  
+
+ Doel: gebruikers helpen om snel te filteren op type game
+
+---
+
+###  Game Overzicht
+De homepage toont meerdere games in een grid layout.
+
+Per game wordt weergegeven:
+- Afbeelding (thumbnail)
+- Titel (visueel via afbeelding)
+- Prijs
+- “Add to cart” knop
+
+Voorbeelden in het prototype:
+- Minecraft ($60)  
+- Fortnite ($30)  
+- Roblox ($50)  
+
+ Doel: gebruikers snel laten browsen en producten toevoegen aan winkelwagen
+
+---
+
+###  Call to Action (CTA)
+Elke game bevat een duidelijke knop:
+- “Add to cart”
+
+ Doel: directe conversie (aankoop stimuleren)
+
+---
+
+##  Design Keuzes
+- Minimalistisch design (clean en overzichtelijk)
+- Duidelijke visuele hiërarchie
+- Focus op producten (games)
+- Neutrale kleuren om afleiding te voorkomen
+
+---
+
+##  UX Overwegingen
+Tijdens het ontwerpen is rekening gehouden met:
+- Eenvoudige navigatie
+- Herkenbare iconen (account, winkelwagen)
+- Overzichtelijke layout (grid structuur)
+- Snelle scanbaarheid van producten
+
+---
+
+##  Huidige Beperkingen van het Prototype
+- Nog geen werkende functionaliteit (alleen visueel)
+- Geen zoekfunctie of filters uitgewerkt
+- Geen detailpagina’s voor games
+- Geen responsive design getest
+
+---
+
+##  Volgende Stappen
+- Prototype testen met gebruikers (Check-fase)
+- Feedback verwerken
+- Functionaliteiten uitbreiden (filters, search)
+- Koppeling maken met LucaStars API
+- Start development fase
+
+---
+
+##  Conclusie
+Het prototype geeft een duidelijke eerste indruk van de webshop en laat zien hoe gebruikers door de homepage kunnen navigeren en games kunnen bekijken. In de volgende fase wordt getest of deze opzet intuïtief en effectief is voor de gebruiker.

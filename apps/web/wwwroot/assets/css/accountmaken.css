@@ -1,0 +1,91 @@
+.Inlogform {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 2rem;
+    max-width: 400px;
+    margin: 5rem auto;
+}
+
+.Inlogform label {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #1f1f1f;
+}
+
+.Inlogform input[type="email"],
+.Inlogform input[type="password"],
+.Inlogform input[type="text"] {
+    padding: 0.6rem 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: "Poppins", sans-serif;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.Inlogform input[type="email"]:focus,
+.Inlogform input[type="password"]:focus,
+.Inlogform input[type="text"]:focus {
+    border-color: #2d4a3e;
+}
+
+.Inlogform input[type="submit"] {
+    margin-top: 0.5rem;
+    padding: 0.75rem;
+    background-color: #2d4a3e;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.Inlogform input[type="submit"]:hover {
+    background-color: #1f3329;
+}
+
+.gegevens-container {
+    max-width: 500px;
+    margin: 2rem auto;
+    padding: 2rem;
+}
+
+.gegevens-container h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.8rem;
+    color: #1f1f1f;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.betaal-knop {
+    display: block;
+    margin-top: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0.75rem 1rem;
+    background-color: #4caf50;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    width: fit-content;
+    text-decoration: none;
+    text-align: center;
+}
+
+.betaal-knop:hover {
+    background-color: #45a049;
+}
